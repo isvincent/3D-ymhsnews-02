@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#211712">
+<meta name="description" content="按年份瀏覽楊梅高中新聞剪輯，在互動式 3D 典藏室中搜尋與閱讀校園新聞。">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="梅高新聞">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+<title>楊梅高中新聞典藏室</title>
+<link rel="icon" href="./校徽.jpg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="楊梅高中 3D 新聞典藏室"></main>
+<div class="shade"></div>
+<header>
+ <div class="brand"><img src="./校徽.jpg" alt="楊梅高中校徽"><div><h1>楊梅高中新聞典藏室</h1><div class="latin">YANG MEI HIGH SCHOOL NEWS ARCHIVE</div></div></div>
+ <nav>
+ <button id="search" title="搜尋剪輯" aria-label="搜尋剪輯"><i data-lucide="search"></i><span>搜尋剪輯</span></button>
+ <button id="sound" class="round" title="開啟音效" aria-label="開啟音效"><i data-lucide="volume-x"></i></button>
+ <button id="help" class="round" title="操作說明" aria-label="操作說明"><i data-lucide="circle-help"></i></button>
+ <button id="fullscreen" class="round" title="全螢幕" aria-label="全螢幕"><i data-lucide="maximize"></i></button>
+ </nav>
+</header>
+<footer>
+ <div id="tips"><span><i data-lucide="move"></i><b>拖曳旋轉</b></span><span><i data-lucide="mouse"></i><b>滾輪縮放</b></span></div>
+ <div id="shelves"></div>
+ <div id="view"><div class="scale"><button id="minus" aria-label="縮小"><i data-lucide="minus"></i></button><button id="plus" aria-label="放大"><i data-lucide="plus"></i></button></div><button id="reset"><i data-lucide="scan"></i>回到全景</button></div>
+</footer>
+<div id="tooltip" hidden></div>
+<div id="offline" role="status" hidden>離線瀏覽 · 僅可查閱索引</div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "楊梅高中新聞典藏室",
+  "short_name": "梅高新聞",
+  "lang": "zh-Hant-TW",
+  "description": "從年份抽屜尋找楊梅高中新聞剪輯，探索 3D 新聞典藏室。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#211712",
+  "background_color": "#221915",
+  "categories": ["education", "news"],
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
